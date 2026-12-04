@@ -5,6 +5,15 @@
     <link>https://paulocleber.github.io/will-sfx-updates/appcast.xml</link>
     <description>Atualizações do Will SFX Beta.</description>
     <item>
+      <title>Will SFX Beta 24.26</title>
+      <description>Separação de voz e instrumental com RoFormer ou Demucs, com comparação de tempo no Mac. Biblioteca de efeitos integrada.</description>
+      <pubDate>Fri, 04 Dec 2026 13:42:53 -0300</pubDate>
+      <sparkle:version>24.26</sparkle:version>
+      <sparkle:shortVersionString>0.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/PauloCleber/will-sfx-updates/releases/download/v24.26/WillSFX-24.26-Atualizacao.zip" length="742993496" type="application/octet-stream" sparkle:edSignature="E8NoARuAQFAzqb7FVxkHh71U5gcqebdfVWX9UIoHOoMZF3V63SaKkCxVSUCY53CoOYb72ZQrXZw2EhMrFTbyBA==" />
+    </item>
+    <item>
       <title>Will SFX Beta 24.22</title>
       <description>Doze pads em MP3 na coleção Premium, com a biblioteca integrada.</description>
       <pubDate>Fri, 27 Nov 2026 00:15:07 -0300</pubDate>
