@@ -1,9 +1,18 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
-    <title>Will SFX Beta</title>
+    <title>Will SFX</title>
     <link>https://paulocleber.github.io/will-sfx-updates/appcast.xml</link>
-    <description>Atualizações do Will SFX Beta.</description>
+    <description>Atualizações do Will SFX.</description>
+    <item>
+      <title>Will SFX 24.31</title>
+      <description>Primeira versão oficial. Interface com degradê suave nas bibliotecas e acabamento mais discreto nas pastas desmarcadas.</description>
+      <pubDate>Wed, 09 Dec 2026 12:22:29 -0300</pubDate>
+      <sparkle:version>24.31</sparkle:version>
+      <sparkle:shortVersionString>24.31</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/PauloCleber/will-sfx-updates/releases/download/v24.31/WillSFX-24.31-Atualizacao.zip" length="740645974" type="application/octet-stream" sparkle:edSignature="G70kLQy20KC8tBBhszZKs5TXJLx/CobYX6Z0NR0cpfyqrtJ+51jxM3JWJYFqef+foSN7kGTALtMI0dXUoWv/AQ==" />
+    </item>
     <item>
       <title>Will SFX Beta 24.29</title>
       <description>Barras de progresso no download e na separação de pistas.</description>
